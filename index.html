@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ING Bank - Überweisungsstatus</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header ING -->
+    <header class="ing-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="ing-logo">ING</div>
+                    <span class="bank-name">ING Bank</span>
+                </div>
+                
+                <nav class="main-nav">
+                    <a href="#" class="nav-link">Konten</a>
+                    <a href="#" class="nav-link active">Überweisungen</a>
+                    <a href="#" class="nav-link">Karten</a>
+                    <a href="#" class="nav-link">Sparen</a>
+                </nav>
+                
+                <div class="user-actions">
+                    <button class="icon-btn">
+                        <i class="fas fa-bell"></i>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="fas fa-user"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Breadcrumb -->
+            <nav class="breadcrumb">
+                <a href="#" class="breadcrumb-link">Startseite</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="#" class="breadcrumb-link">Überweisungen</a>
+                <i class="fas fa-chevron-right"></i>
+                <span class="breadcrumb-current">Überweisungsstatus</span>
+            </nav>
+
+            <!-- Progress Section -->
+            <section class="transfer-progress-card">
+                <div class="card-header">
+                    <h1 class="page-title">Überweisungsstatus</h1>
+                    <div class="status-indicator">
+                        <i class="fas fa-clock text-orange"></i>
+                        <span>In Bearbeitung</span>
+                    </div>
+                </div>
+
+                <div class="progress-section">
+                    <div class="progress-header">
+                        <span>Überweisungsfortschritt</span>
+                        <span class="progress-percentage">100%</span>
+                    </div>
+                    
+                    <div class="progress-bar-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill">
+                                <div class="progress-indicator"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-labels">
+                        <span>Eingeleitet</span>
+                        <span>In Bearbeitung</span>
+                        <span>Abgeschlossen</span>
+                    </div>
+                </div>
+
+                <!-- Alert Message -->
+                <div class="alert-message success">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div class="alert-content">
+                        <h3>⚠️ Wichtiger Hinweis</h3>
+                        <p>Die Übertragung Ihrer Transaktion ist nun zu <strong>100 %</strong> abgeschlossen. Die Mittel erscheinen jedoch noch nicht auf Ihrem Konto, da ein letzter obligatorischer Schritt noch zu erfüllen ist: die Zahlung der Grundbuchgebühren in Höhe von <strong>433 Euro</strong>, innerhalb von 24 Stunden vor Strafzahlung.</p>
+                        <p>Sobald diese Gebühren bezahlt sind, wird die endgültige Validierung durchgeführt und die Mittel stehen sofort auf Ihrem Konto zur Verfügung.</p>
+                        <p>Wir danken Ihnen für Ihre Geduld und Ihr Verständnis.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Details Grid -->
+            <div class="details-grid">
+                <!-- Transfer Details -->
+                <section class="details-card">
+                    <h2 class="card-title">
+                        <i class="fas fa-euro-sign text-orange"></i>
+                        Überweisungsdetails
+                    </h2>
+                    
+                    <div class="details-list">
+                        <div class="detail-item">
+                            <span class="detail-label">Betrag</span>
+                            <span class="detail-value amount">€55,000.00</span>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <span class="detail-label">Eingangsdatum</span>
+                            <div class="detail-value">
+                                <div>5. September 2025</div>
+                                <div class="detail-time">12:45</div>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <span class="detail-label">Voraussichtliche Ankunft</span>
+                            <div class="detail-value">
+                                <div>11. September 2025</div>
+                                <div class="detail-time">11:23</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Timeline -->
+                <section class="details-card">
+                    <h2 class="card-title">
+                        <i class="fas fa-list text-orange"></i>
+                        Überweisungsverlauf
+                    </h2>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-indicator completed"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-title">Überweisung eingeleitet</div>
+                                <div class="timeline-time">5. September 2025, 12:45</div>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-indicator completed"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-title">Bearbeitung läuft</div>
+                                <div class="timeline-time">5. September 2025, 13:15</div>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-indicator warning"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-title warning">Ausgesetzt - Steuer erforderlich</div>
+                                <div class="timeline-time">11. September 2025, 09:30</div>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-indicator pending"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-title pending">Abschluss</div>
+                                <div class="timeline-time pending">Ausstehend</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Participants Info -->
+            <div class="participants-grid">
+                <!-- Sender -->
+                <section class="participant-card">
+                    <h2 class="card-title">
+                        <i class="fas fa-paper-plane text-orange"></i>
+                        Absender
+                    </h2>
+                    
+                    <div class="participant-info">
+                        <div class="info-item">
+                            <label>Kontoinhaber</label>
+                            <div class="info-value">Carla Sofia Martins Carrasco</div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <label>IBAN</label>
+                            <div class="info-value iban-code">IE17 MODR 9903 5506 8058 17</div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <label>BIC</label>
+                            <div class="info-value bic-code">MODRIE22XXX</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Recipient -->
+                <section class="participant-card">
+                    <h2 class="card-title">
+                        <i class="fas fa-inbox text-orange"></i>
+                        Empfänger
+                    </h2>
+                    
+                    <div class="participant-info">
+                        <div class="info-item">
+                            <label>Kontoinhaber</label>
+                            <div class="info-value">Elke Petra Rixen</div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <label>IBAN</label>
+                            <div class="info-value iban-code">DE54 3002 0900 5350 9467 76</div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <label>BIC</label>
+                            <div class="info-value bic-code">CMCIDEDDXXX</div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <label>Bank</label>
+                            <div class="info-value">TARGOBANK</div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <label>Adresse</label>
+                            <div class="info-value address">
+                                TARGOBANK AG & Co. KGaA<br>
+                                Kasernenstraße 10<br>
+                                40213 Düsseldorf
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn btn-primary" onclick="window.location.href='payment.html'">
+                    <i class="fas fa-credit-card"></i>
+                    Zahlen
+                </button>
+                <button class="btn btn-secondary">
+                    <i class="fas fa-download"></i>
+                    Beleg herunterladen
+                </button>
+                <button class="btn btn-secondary" onclick="window.location.href='mailto:enricamassonef@gmail.com'">
+                    <i class="fas fa-phone"></i>
+                    Kontaktieren Sie Ihren Fallmanager
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="ing-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="ing-logo">ING</div>
+                        <span class="bank-name">ING Bank</span>
+                    </div>
+                    <p>Ihr vertrauensvoller Bankpartner</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Konten</a></li>
+                        <li><a href="#">Überweisungen</a></li>
+                        <li><a href="#">Sparen</a></li>
+                        <li><a href="#">Kredite</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Hilfezentrum</a></li>
+                        <li><a href="#">Kontakt</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Rechtliches</h3>
+                    <ul>
+                        <li><a href="#">Bedingungen</a></li>
+                        <li><a href="#">Datenschutz</a></li>
+                        <li><a href="#">Sicherheit</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 ING Bank. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>

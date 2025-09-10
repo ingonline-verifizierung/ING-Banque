@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>payment</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ING Bank - Zahlungsdetails</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header ING -->
+    <header class="ing-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="ing-logo">ING</div>
+                    <span class="bank-name">ING Bank</span>
+                </div>
+                
+                <nav class="main-nav">
+                    <a href="#" class="nav-link">Konten</a>
+                    <a href="#" class="nav-link active">Überweisungen</a>
+                    <a href="#" class="nav-link">Karten</a>
+                    <a href="#" class="nav-link">Sparen</a>
+                </nav>
+                
+                <div class="user-actions">
+                    <button class="icon-btn">
+                        <i class="fas fa-bell"></i>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="fas fa-user"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Breadcrumb -->
+            <nav class="breadcrumb">
+                <a href="index.html" class="breadcrumb-link">Startseite</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="index.html" class="breadcrumb-link">Überweisungen</a>
+                <i class="fas fa-chevron-right"></i>
+                <span class="breadcrumb-current">Zahlung</span>
+            </nav>
+
+            <!-- Payment Section -->
+            <section class="payment-card">
+                <div class="card-header">
+                    <h1 class="page-title">Zahlungsdetails</h1>
+                    <div class="status-indicator">
+                        <i class="fas fa-credit-card text-orange"></i>
+                        <span>Zahlung erforderlich</span>
+                    </div>
+                </div>
+
+                <!-- Payment Amount -->
+                <div class="payment-amount-section">
+                    <div class="amount-display">
+                        <span class="amount-label">Zu zahlender Betrag:</span>
+                        <span class="amount-value">433,00 €</span>
+                    </div>
+                    <p class="amount-description">Grundbuchgebühren</p>
+                </div>
+
+                <!-- Bank Details -->
+                <div class="bank-details-section">
+                    <h2 class="section-title">
+                        <i class="fas fa-university text-orange"></i>
+                        Bankverbindung für die Überweisung
+                    </h2>
+                    
+                    <div class="bank-details">
+                        <div class="detail-row">
+                            <span class="detail-label">Name:</span>
+                            <span class="detail-value">CORALIE MÉLANIE BLANDINE THUILIER</span>
+                        </div>
+                        
+                        <div class="detail-row">
+                            <span class="detail-label">IBAN:</span>
+                            <span class="detail-value iban-display">GB29 CLJU 0413 0767 6387 45</span>
+                        </div>
+                        
+                        <div class="detail-row">
+                            <span class="detail-label">Bankleitzahl:</span>
+                            <span class="detail-value bic-display">CLJUGB21</span>
+                        </div>
+                        
+                        <div class="detail-row">
+                            <span class="detail-label">Verweis:</span>
+                            <span class="detail-value">Service</span>
+                        </div>
+                        
+                        <div class="detail-row">
+                            <span class="detail-label">Überweisungsart:</span>
+                            <span class="detail-value transfer-type">Sofort</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Instructions -->
+                <div class="instructions-section">
+                    <h3 class="instructions-title">
+                        <i class="fas fa-info-circle text-orange"></i>
+                        Anweisungen
+                    </h3>
+                    <ul class="instructions-list">
+                        <li>Überweisen Sie den genauen Betrag von <strong>433,00 €</strong></li>
+                        <li>Verwenden Sie den angegebenen Verweis: <strong>"Service"</strong></li>
+                        <li>Die Überweisung muss als <strong>Sofortüberweisung</strong> durchgeführt werden</li>
+                        <li>Nach erfolgter Zahlung wird Ihre ursprüngliche Überweisung automatisch freigegeben</li>
+                        <li>Die Bearbeitung erfolgt innerhalb von 24 Stunden nach Zahlungseingang</li>
+                    </ul>
+                </div>
+
+                <!-- Warning Alert -->
+                <div class="payment-alert">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div class="alert-content">
+                        <h3>Wichtiger Hinweis</h3>
+                        <p>Stellen Sie sicher, dass alle Angaben korrekt sind. Bei fehlerhaften Überweisungen können zusätzliche Bearbeitungsgebühren anfallen.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Action Buttons -->
+            <div class="payment-actions">
+                <button class="btn btn-secondary" onclick="window.history.back()">
+                    <i class="fas fa-arrow-left"></i>
+                    Zurück
+                </button>
+                <button class="btn btn-primary" onclick="copyBankDetails()">
+                    <i class="fas fa-copy"></i>
+                    Bankdaten kopieren
+                </button>
+                <button class="btn btn-secondary" onclick="window.location.href='mailto:enricamassonef@gmail.com'">
+                    <i class="fas fa-envelope"></i>
+                    Support kontaktieren
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="ing-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="ing-logo">ING</div>
+                        <span class="bank-name">ING Bank</span>
+                    </div>
+                    <p>Ihr vertrauensvoller Bankpartner</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Konten</a></li>
+                        <li><a href="#">Überweisungen</a></li>
+                        <li><a href="#">Sparen</a></li>
+                        <li><a href="#">Kredite</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Hilfezentrum</a></li>
+                        <li><a href="#">Kontakt</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Rechtliches</h3>
+                    <ul>
+                        <li><a href="#">Bedingungen</a></li>
+                        <li><a href="#">Datenschutz</a></li>
+                        <li><a href="#">Sicherheit</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 ING Bank. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Fonction pour copier les détails bancaires
+        function copyBankDetails() {
+            const bankDetails = `Name: CORALIE MÉLANIE BLANDINE THUILIER
+IBAN: GB29 CLJU 0413 0767 6387 45
+Bankleitzahl: CLJUGB21
+Verweis: Service
+Überweisungsart: Sofort
+Betrag: 433,00 €`;
+
+            navigator.clipboard.writeText(bankDetails).then(function() {
+                // Afficher une notification de succès
+                showNotification('Bankdaten erfolgreich kopiert!');
+            }, function(err) {
+                console.error('Erreur lors de la copie: ', err);
+                showNotification('Fehler beim Kopieren der Daten', 'error');
+            });
+        }
+
+        // Fonction pour afficher les notifications
+        function showNotification(message, type = 'success') {
+            const notification = document.createElement('div');
+            notification.className = `notification ${type}`;
+            notification.textContent = message;
+            
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: ${type === 'success' ? '#10B981' : '#EF4444'};
+                color: white;
+                padding: 1rem 1.5rem;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                z-index: 1000;
+                font-family: 'Source Sans Pro', Arial, sans-serif;
+                font-weight: 500;
+            `;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.remove();
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
